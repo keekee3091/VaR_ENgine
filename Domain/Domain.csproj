@@ -11,7 +11,6 @@
     <Folder Include="DomainServices\" />
     <Folder Include="DomainEvents\" />
     <Folder Include="Entities\" />
-    <Folder Include="Exceptions\" />
     <Folder Include="Specifications\" />
   </ItemGroup>
 

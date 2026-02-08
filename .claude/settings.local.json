@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(git -C C:DevVaR_EngineVaR_Engine status)",
+      "Bash(git add:*)"
+    ]
+  }
+}

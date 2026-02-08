@@ -1,11 +1,1 @@
-namespace Domain.Tests
-{
-    public class UnitTest1
-    {
-        [Fact]
-        public void Test1()
-        {
-
-        }
-    }
-}
+// Placeholder removed — tests are organized by folder (e.g. ValueObjects/)
